@@ -27,4 +27,4 @@ Enter a number: 5
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/01_printing_table.py)
+[Download/open the Python source](01_printing_table.py)
