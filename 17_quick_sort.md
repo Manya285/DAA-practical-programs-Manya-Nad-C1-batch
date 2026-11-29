@@ -31,4 +31,4 @@ Sorted list: [1, 2, 4, 7, 9]
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/17_quick_sort.py)
+[Download/open the Python source](17_quick_sort.py)
