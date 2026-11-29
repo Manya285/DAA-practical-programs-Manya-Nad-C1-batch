@@ -40,4 +40,4 @@ Total weight: 7
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/37_krushkals_algorithm.py)
+[Download/open the Python source](37_krushkals_algorithm.py)
