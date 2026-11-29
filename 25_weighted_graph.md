@@ -29,4 +29,4 @@ C -> [('A', 2), ('B', 5)]
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/25_weighted_graph.py)
+[Download/open the Python source](25_weighted_graph.py)
