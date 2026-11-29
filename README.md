@@ -45,8 +45,8 @@
 | 32 | Memory Used | [Program 32](program_pages/32_memory_used.md) |
 | 33 | Array Creation | [Program 33](program_pages/33_array_creation.md) |
 | 34 | Insert Element at Position | [Program 34](program_pages/34_insert_element_at_position.md) |
-| 35 | Delete element from Position | [Program 35](program_pages/35_delete_element_from_position.md) |
-| 36 | Prims Algorithm | [Program 36](program_pages/36_prims_algorithm.md) |
+| 35 | Delete element from Position | [Program 35](35_delete_element_from_position.md) |
+| 36 | Prims Algorithm | [Program 36](36_prims_algorithm.md) |
 | 37 | Krushkals Algorithm | [Program 37](program_pages/37_krushkals_algorithm.md) |
 | 38 | Knapsack Problem | [Program 38](program_pages/38_knapsack_problem.md) 
 
