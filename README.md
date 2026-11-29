@@ -50,4 +50,224 @@
 | 37 | Krushkals Algorithm | [Program 37](37_krushkals_algorithm.md) |
 | 38 | Knapsack Problem | [Program 38](38_knapsack_problem.md) 
 
+---
+
+# PROGRAMS
+
+## Program 1: Printing Table
+
+**Objective:** Print the multiplication table of a given number.
+
+### Python Program
+```python
+n = int(input("Enter a number: "))
+for i in range(1, 11):
+    print(f"{n} x {i} = {n * i}")
+```
+
+### Sample Output
+```text
+Enter a number: 5
+5 x 1 = 5
+5 x 2 = 10
+...
+5 x 10 = 50
+```
+
+---
+
+## Program 2: Allocation of Grades
+
+**Objective:** Allocate a grade according to the marks entered by the user.
+
+### Python Program
+```python
+marks = float(input("Enter marks (0-100): "))
+if not 0 <= marks <= 100:
+    print("Invalid marks")
+elif marks >= 90:
+    print("Grade: A")
+elif marks >= 80:
+    print("Grade: B")
+elif marks >= 70:
+    print("Grade: C")
+elif marks >= 60:
+    print("Grade: D")
+else:
+    print("Grade: F")
+```
+
+### Sample Output
+```text
+Enter marks (0-100): 86
+Grade: B
+```
+
+---
+
+## Program 3: Largest of Three Numbers
+
+**Objective:** Find the largest among three numbers.
+
+### Python Program
+```python
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+c = float(input("Enter third number: "))
+largest = max(a, b, c)
+print("Largest number:", largest)
+```
+
+### Sample Output
+```text
+Enter first number: 12
+Enter second number: 25
+Enter third number: 9
+Largest number: 25.0
+```
+
+---
+
+## Program 4: Prime Number Check
+
+**Objective:** Check whether a number is prime or not.
+
+### Python Program
+```python
+n = int(input("Enter a number: "))
+if n <= 1:
+    print("Not a Prime Number")
+else:
+    for i in range(2, int(n ** 0.5) + 1):
+        if n % i == 0:
+            print("Not a Prime Number")
+            break
+    else:
+        print("Prime Number")
+```
+
+### Sample Output
+```text
+Enter a number: 17
+Prime Number
+```
+
+---
+
+## Program 5: Fibonacci Series without Recursion
+
+**Objective:** Generate Fibonacci series using iteration.
+
+### Python Program
+```python
+n = int(input("Enter number of terms: "))
+a, b = 0, 1
+for _ in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
+print()
+```
+
+### Sample Output
+```text
+Enter number of terms: 7
+0 1 1 2 3 5 8
+```
+---
+
+## Program 6: Fibonacci Series with Recursion
+
+**Objective:** Generate Fibonacci numbers using a recursive function.
+
+### Python Program
+```python
+def fibonacci(n):
+    if n <= 1:
+        return n
+    return fibonacci(n - 1) + fibonacci(n - 2)
+
+terms = int(input("Enter number of terms: "))
+for i in range(terms):
+    print(fibonacci(i), end=" ")
+print()
+```
+
+### Sample Output
+```text
+Enter number of terms: 7
+0 1 1 2 3 5 8
+```
+
+---
+
+## Program 7: Factorial of a Number without Recursion
+
+**Objective:** Calculate factorial using a loop.
+
+### Python Program
+```python
+n = int(input("Enter a non-negative integer: "))
+if n < 0:
+    print("Factorial is not defined for negative numbers")
+else:
+    fact = 1
+    for i in range(1, n + 1):
+        fact *= i
+    print("Factorial:", fact)
+```
+
+### Sample Output
+```text
+Enter a non-negative integer: 5
+Factorial: 120
+```
+
+---
+
+## Program 8: Factorial using Recursion
+
+**Objective:** Calculate factorial using recursion.
+
+### Python Program
+```python
+def factorial(n):
+    if n <= 1:
+        return 1
+    return n * factorial(n - 1)
+
+n = int(input("Enter a non-negative integer: "))
+if n < 0:
+    print("Factorial is not defined for negative numbers")
+else:
+    print("Factorial:", factorial(n))
+```
+
+### Sample Output
+```text
+Enter a non-negative integer: 5
+Factorial: 120
+```
+
+---
+
+## Program 9: Testing of Constraints
+
+**Objective:** Validate input values against simple constraints.
+
+### Python Program
+```python
+age = int(input("Enter age: "))
+marks = float(input("Enter marks (0-100): "))
+if age >= 18 and 0 <= marks <= 100:
+    print("All constraints satisfied")
+else:
+    print("Constraint violation")
+```
+
+### Sample Output
+```text
+Enter age: 20
+Enter marks (0-100): 78
+All constraints satisfied
+```
 
