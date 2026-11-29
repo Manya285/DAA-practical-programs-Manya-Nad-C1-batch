@@ -1,9 +1,9 @@
 # DESIGN AND ANALYSIS OF ALGORITHMS (DAA)
 ## Practical File
 
-**Student Name:** [Enter your name]  
-**Enrollment Number:** [Enter your enrollment number]  
-**Faculty Name:** [Enter faculty name]  
+**Student Name:** Manya Nad  
+**Enrollment Number:** 240148  
+**Faculty Name:** Dr. P.K Bishnoi  
 
 ---
 
