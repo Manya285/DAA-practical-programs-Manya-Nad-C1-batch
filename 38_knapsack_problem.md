@@ -35,4 +35,4 @@ Maximum value: 7
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/38_knapsack_problem.py)
+[Download/open the Python source](38_knapsack_problem.py)
