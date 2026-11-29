@@ -26,9 +26,7 @@ plt.show()
 ```
 
 ## Sample Output
-```text
-Output: A line graph of y = x² is displayed.
-```
+![Program 10 Output](program10_output.png)
 
 ## Source Code File
 [Download/open the Python source](10_graphs_matplotlib_pyplot.py)
