@@ -31,4 +31,4 @@ Output: A line graph of y = x² is displayed.
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/10_graphs_matplotlib_pyplot.py)
+[Download/open the Python source](10_graphs_matplotlib_pyplot.py)
