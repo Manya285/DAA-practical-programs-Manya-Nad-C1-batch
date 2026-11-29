@@ -26,4 +26,4 @@ D -> []
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/24_directed_graph.py)
+[Download/open the Python source](24_directed_graph.py)
