@@ -34,4 +34,4 @@ Grade: B
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/02_allocation_of_grades.py)
+[Download/open the Python source](02_allocation_of_grades.py)
