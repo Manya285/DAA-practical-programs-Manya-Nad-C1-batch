@@ -30,4 +30,4 @@ Element found at index 2
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/13_linear_search.py)
+[Download/open the Python source](13_linear_search.py)
