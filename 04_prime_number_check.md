@@ -31,4 +31,4 @@ Prime Number
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/04_prime_number_check.py)
+[Download/open the Python source](04_prime_number_check.py)
