@@ -38,4 +38,4 @@ Sorted list: [1, 3, 5, 8, 9]
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/16_merge_sort.py)
+[Download/open the Python source](16_merge_sort.py)
