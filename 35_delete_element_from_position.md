@@ -31,4 +31,4 @@ Updated list: [10, 20, 40]
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/35_delete_element_from_position.py)
+[Download/open the Python source](35_delete_element_from_position.py)
