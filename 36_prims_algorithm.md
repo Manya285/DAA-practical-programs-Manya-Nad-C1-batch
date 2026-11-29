@@ -46,4 +46,4 @@ Total weight: 7
 ```
 
 ## Source Code File
-[Download/open the Python source](programs/36_prims_algorithm.py)
+[Download/open the Python source](36_prims_algorithm.py)
