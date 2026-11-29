@@ -29,4 +29,4 @@ Sorted list: [11, 12, 22, 25, 64]
 ```
 
 ## Source Code File
-[Download/open the Python source](../programs/19_selection_sort.py)
+[Download/open the Python source](19_selection_sort.py)
